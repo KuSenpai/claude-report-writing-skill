@@ -77,3 +77,52 @@ with a statistical test. Use "state-of-the-art" only with a named benchmark and 
 - Never invent a citation. Use `[CITE: …]` as a placeholder.
 - Do not copy wording from sources. Paraphrase, and quote only short phrases, in quotation
   marks with a citation.
+
+## 8. Avoid "AI tells"
+
+Readers on forums and social media (Hacker News, the OpenAI community forum, VnReview) and
+Wikipedia's AI Cleanup guide name recurring patterns that make text feel machine-written.
+Most of these patterns are also just weak writing, so remove them. The goal is clearer
+writing, not hiding AI use: if the venue or employer requires AI-use disclosure, remind the user.
+
+**Words and sentences**
+- Inflated significance: *stands as a testament*, *plays a pivotal role*, *sets the stage
+  for*. State the concrete fact instead.
+- Stock vocabulary: *delve, leverage, seamless, showcase, foster, tapestry, crucial*. The
+  same goes for chains of *Additionally / Moreover / Furthermore*. Use plain words and
+  ordinary links ("also", "but", "so").
+- "Not X, but Y" and "not just X, but also Y" contrasts. Use them only when someone
+  actually believed X.
+- Reflexive triplets (three adjectives, three examples) in every paragraph. Give as many
+  items as there really are.
+- Em dashes everywhere. Use commas, colons, or a new sentence most of the time.
+- Vietnamese: overuse of *không chỉ… mà còn*, *trong bối cảnh*, *góp phần*, *đóng vai trò
+  quan trọng*, and heavy Sino-Vietnamese wording where a plain word works.
+
+**Formatting**
+- Bullets and subheadings only where the content is truly a list or a separate topic.
+  Write reasoning as prose.
+- Do not start every bullet with a **Bold label:**. Bold only a few key terms.
+- No emoji in headings or as bullets. The status dots in the weekly template are the one
+  exception.
+- Vary paragraph and sentence length. Do not write every paragraph as one opener, three
+  even sentences, and a wrap-up line.
+- No closing "challenges and future prospects" boilerplate and no vague upbeat summary.
+- When the output goes into Word or email, make sure no raw Markdown (`**`, `#`, `---`)
+  is left behind.
+
+**Content**
+- Prefer specifics: names, numbers, dates, PR or ticket IDs, what exactly failed. Vague
+  text is the strongest tell and the biggest quality problem.
+- Take a position when the evidence supports one (see §1). Do not balance every claim
+  with "however, some argue…".
+- Keep one consistent voice across sections. Match the user's own notes and register.
+
+**Leftovers (always remove)**
+- Chatbot phrases: "I hope this helps", "Certainly!", "Would you like me to…",
+  "based on the information available".
+- Unfilled template brackets that are not intentional placeholders.
+- Invented citations or facts. This is the most damaging tell of all.
+
+Caveat: no single sign proves AI authorship, and detectors misfire, especially on clear
+writers and non-native speakers. Use this list to improve the text, never to accuse someone.

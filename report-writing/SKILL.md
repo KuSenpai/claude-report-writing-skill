@@ -86,6 +86,8 @@ Run the checklist at the end of the loaded reference. At minimum:
 - [ ] No invented facts. Every placeholder is clearly marked.
 - [ ] Claims match the evidence (see claim-strength scale in `references/style-rules.md`).
 - [ ] Terms are defined on first use and used the same way throughout.
+- [ ] No "AI tells": no stock phrases, no needless bullets or bold, no chatbot
+      leftovers (see section 8 of `references/style-rules.md`).
 - [ ] Length fits the request (abstract ≤ ~250 words; weekly report fits on one screen).
 
 ## Language
